@@ -2,4 +2,4 @@
 # Everything else in the engine, MCP server, viewer, and live feed is
 # CPython standard library.
 # Pinned exactly so releases are reproducible.
-PyYAML==6.0.3
+PyYAML==6.0.4
