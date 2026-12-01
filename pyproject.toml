@@ -5,7 +5,7 @@ description = "A second set of eyes for AI coding agents: reviews their plans, c
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
-dependencies = ["PyYAML==6.0.3"]
+dependencies = ["PyYAML==6.0.4"]
 authors = [{ name = "Wisp contributors" }]
 keywords = ["code-review", "mcp", "ai-agents", "antigravity", "developer-tools"]
 classifiers = [
